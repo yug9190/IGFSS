@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+
+<!-- 
+  Root container using BorderPane, similar to Swing's BorderLayout.
+  The 'fx:controller' attribute links this FXML file to your Java logic class.
+  The 'stylesheets' attribute links the CSS file for styling.
+-->
+<BorderPane fx:id="rootPane" prefHeight="500.0" prefWidth="800.0" 
+            xmlns="http://javafx.com/javafx/8.0.171" 
+            xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="client.IGFSSClientController"
+            stylesheets="@styles.css">
+   
+   <!-- Top section for the control buttons, similar to your JPanel -->
+   <top>
+      <HBox alignment="CENTER" spacing="10" styleClass="button-bar" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets top="10" right="10" bottom="10" left="10" />
+         </padding>
+         <children>
+            <Button fx:id="btnOlder" mnemonicParsing="false" onAction="#registerOlder" text="Register Older Couple" />
+            <Button fx:id="btnYoung" mnemonicParsing="false" onAction="#registerYoung" text="Register Young Family" />
+            <Button fx:id="btnList" mnemonicParsing="false" onAction="#listFidn" text="View FIDN List" />
+            <Button fx:id="btnDetails" mnemonicParsing="false" onAction="#getDetails" text="Get Details" />
+         </children>
+      </HBox>
+   </top>
+
+   <!-- Center section for the data table -->
+   <center>
+      <TableView fx:id="tableView" BorderPane.alignment="CENTER">
+        <columns>
+          <TableColumn fx:id="fidnCol" prefWidth="75.0" text="FIDN" />
+          <TableColumn fx:id="spouse1Col" prefWidth="150.0" text="Spouse 1" />
+          <TableColumn fx:id="spouse2Col" prefWidth="150.0" text="Spouse 2" />
+          <TableColumn fx:id="typeCol" prefWidth="125.0" text="Type" />
+          <TableColumn fx:id="addressCol" prefWidth="250.0" text="Address" />
+        </columns>
+         <BorderPane.margin>
+            <Insets bottom="10.0" left="10.0" right="10.0" />
+         </BorderPane.margin>
+      </TableView>
+   </center>
+
+</BorderPane>

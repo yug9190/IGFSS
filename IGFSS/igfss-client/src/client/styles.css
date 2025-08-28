@@ -1,0 +1,77 @@
+/* General styling for the main window */
+
+.root {
+    -fx-font-family: 'Segoe UI', Arial, sans-serif;
+    -fx-background-color: #F4F7FC;
+    /* A light, clean background */
+}
+
+
+/* Styling for the HBox containing the buttons */
+
+.button-bar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E0E0E0;
+    -fx-border-width: 0 0 1 0;
+    /* Bottom border line */
+}
+
+
+/* General button styling */
+
+.button {
+    -fx-background-color: #4A90E2;
+    /* A pleasant blue */
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-padding: 8 15 8 15;
+    -fx-cursor: hand;
+}
+
+
+/* Button effect on hover */
+
+.button:hover {
+    -fx-background-color: #357ABD;
+    /* A darker blue on hover */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 5, 0.0, 0, 1);
+}
+
+
+/* Styling for the table view */
+
+.table-view {
+    -fx-border-color: #D6D6D6;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+
+/* Styling for the table column headers */
+
+.table-view .column-header-background {
+    -fx-background-color: #EDF2F9;
+    -fx-background-radius: 5 5 0 0;
+    -fx-background-insets: 0 0 0 0;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 35;
+    -fx-border-color: transparent transparent #D6D6D6 transparent;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+
+/* Remove the strange glowing effect on focus */
+
+.table-view:focused {
+    -fx-background-color: -fx-box-border, -fx-control-inner-background;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 1, 0;
+}
